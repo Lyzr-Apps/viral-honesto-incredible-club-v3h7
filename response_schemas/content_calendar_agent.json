@@ -1,0 +1,35 @@
+{
+  "agent_name": "Content Calendar Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "calendar_name": "string",
+    "duration": "string",
+    "platform": "string",
+    "start_date": "string",
+    "end_date": "string",
+    "daily_schedule": [
+      {
+        "date": "string",
+        "day_of_week": "string",
+        "slots": [
+          {
+            "time": "string",
+            "post_title": "string",
+            "hook": "string",
+            "platform": "string",
+            "content_format": "string",
+            "content_type": "string",
+            "notes": "string"
+          }
+        ]
+      }
+    ],
+    "strategy_notes": {
+      "posting_cadence": "string",
+      "content_mix_rationale": "string",
+      "optimization_tips": "string"
+    }
+  }
+}

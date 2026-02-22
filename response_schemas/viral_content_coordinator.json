@@ -1,0 +1,35 @@
+{
+  "agent_name": "Viral Content Coordinator",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "batch_name": "string",
+    "niche": "string",
+    "platform": "string",
+    "content_goal": "string",
+    "trend_summary": {
+      "top_trends": ["string"],
+      "recommended_formats": ["string"],
+      "key_hashtags": ["string"]
+    },
+    "posts": [
+      {
+        "post_number": "number",
+        "hook": "string",
+        "caption": "string",
+        "cta": "string",
+        "hashtags": {
+          "high_volume": ["string"],
+          "medium_volume": ["string"],
+          "niche_specific": ["string"]
+        },
+        "suggested_posting_time": "string",
+        "content_format": "string",
+        "platform": "string",
+        "content_angle": "string"
+      }
+    ],
+    "strategy_notes": "string"
+  }
+}

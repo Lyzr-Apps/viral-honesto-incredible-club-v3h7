@@ -1,0 +1,98 @@
+{
+  "agent_name": "Viral Content Coordinator",
+  "agent_id": "699a87e9dd556abc9a926d1e",
+  "description": "Coordinates trend research and content writing sub-agents, aggregates results into a complete viral content package with posts, hooks, hashtags, and timing suggestions",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "batch_name": "string",
+    "niche": "string",
+    "platform": "string",
+    "content_goal": "string",
+    "trend_summary": {
+      "top_trends": [
+        "string"
+      ],
+      "recommended_formats": [
+        "string"
+      ],
+      "key_hashtags": [
+        "string"
+      ]
+    },
+    "posts": [
+      {
+        "post_number": "number",
+        "hook": "string",
+        "caption": "string",
+        "cta": "string",
+        "hashtags": {
+          "high_volume": [
+            "string"
+          ],
+          "medium_volume": [
+            "string"
+          ],
+          "niche_specific": [
+            "string"
+          ]
+        },
+        "suggested_posting_time": "string",
+        "content_format": "string",
+        "platform": "string",
+        "content_angle": "string"
+      }
+    ],
+    "strategy_notes": "string"
+  },
+  "example_response": {
+    "batch_name": "sample string",
+    "niche": "sample string",
+    "platform": "sample string",
+    "content_goal": "sample string",
+    "trend_summary": {
+      "top_trends": [
+        "sample string"
+      ],
+      "recommended_formats": [
+        "sample string"
+      ],
+      "key_hashtags": [
+        "sample string"
+      ]
+    },
+    "posts": [
+      {
+        "post_number": 0,
+        "hook": "sample string",
+        "caption": "sample string",
+        "cta": "sample string",
+        "hashtags": {
+          "high_volume": [
+            "sample string"
+          ],
+          "medium_volume": [
+            "sample string"
+          ],
+          "niche_specific": [
+            "sample string"
+          ]
+        },
+        "suggested_posting_time": "sample string",
+        "content_format": "sample string",
+        "platform": "sample string",
+        "content_angle": "sample string"
+      }
+    ],
+    "strategy_notes": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

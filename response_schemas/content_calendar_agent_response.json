@@ -1,0 +1,74 @@
+{
+  "agent_name": "Content Calendar Agent",
+  "agent_id": "699a880ee6195f9129d6b8b4",
+  "description": "Organizes generated content into a structured weekly/monthly content calendar with platform-specific scheduling, posting cadence, and content mix strategy",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "calendar_name": "string",
+    "duration": "string",
+    "platform": "string",
+    "start_date": "string",
+    "end_date": "string",
+    "daily_schedule": [
+      {
+        "date": "string",
+        "day_of_week": "string",
+        "slots": [
+          {
+            "time": "string",
+            "post_title": "string",
+            "hook": "string",
+            "platform": "string",
+            "content_format": "string",
+            "content_type": "string",
+            "notes": "string"
+          }
+        ]
+      }
+    ],
+    "strategy_notes": {
+      "posting_cadence": "string",
+      "content_mix_rationale": "string",
+      "optimization_tips": "string"
+    }
+  },
+  "example_response": {
+    "calendar_name": "sample string",
+    "duration": "sample string",
+    "platform": "sample string",
+    "start_date": "sample string",
+    "end_date": "sample string",
+    "daily_schedule": [
+      {
+        "date": "sample string",
+        "day_of_week": "sample string",
+        "slots": [
+          {
+            "time": "sample string",
+            "post_title": "sample string",
+            "hook": "sample string",
+            "platform": "sample string",
+            "content_format": "sample string",
+            "content_type": "sample string",
+            "notes": "sample string"
+          }
+        ]
+      }
+    ],
+    "strategy_notes": {
+      "posting_cadence": "sample string",
+      "content_mix_rationale": "sample string",
+      "optimization_tips": "sample string"
+    }
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

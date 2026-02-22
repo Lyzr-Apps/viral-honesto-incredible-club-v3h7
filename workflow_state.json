@@ -1,0 +1,20 @@
+{
+  "agents": {
+    "viral_content_coordinator": {
+      "agent_id": "699a87e9dd556abc9a926d1e",
+      "type": "manager"
+    },
+    "trend_research_agent": {
+      "agent_id": "699a87c9e6195f9129d6b8b0",
+      "type": "sub-agent"
+    },
+    "viral_content_writer": {
+      "agent_id": "699a87c9482d2b477bfc47ef",
+      "type": "sub-agent"
+    },
+    "content_calendar_agent": {
+      "agent_id": "699a880ee6195f9129d6b8b4",
+      "type": "independent"
+    }
+  }
+}
